@@ -11,4 +11,4 @@ Palvelupyyntöjen hallintajärjestelmä asennetaan **Debian 12** - virtuaalikone
 RAM | 4GB
 CPU/ydin | 3kpl
 Levytila | 20 GB
-Verkkoliitäntä | NAT
+Verkkoliitäntä | NatSwitch
