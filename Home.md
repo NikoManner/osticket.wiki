@@ -12,3 +12,6 @@ RAM | 4GB
 CPU/ydin | 3kpl
 Levytila | 20 GB
 Verkkoliitäntä | NatSwitch
+Secure Boot | Microsoft  UEFI Certificate Authority
+Kiintolevy | Helpdesk.vhdx
+DVD-asema | `M:/lnx/debian-12.7.0-amd64-netinst.iso
