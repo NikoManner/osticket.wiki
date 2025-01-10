@@ -41,4 +41,4 @@ Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin v
 
 ![image](https://github.com/user-attachments/assets/d507dd5c-c610-4e25-9daf-45a426628c90)
 
-
+Lopuksi määritellään, mistä virtuaalikoeen käyttöjärjestlmän asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1). Asennuksen voi tehdä myös oikealta DVD-asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4). 
