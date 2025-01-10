@@ -38,3 +38,7 @@ Valitaan tarkoitukseen soveltuva virtuaalikytkin . `Bridged` - verkko mahdollist
 Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin (3). 
 
 > :warning: Oletuksena kiintolevyn koko on 127.GB, levyn koko OSTicketille voi olla esim 20 GB. 
+
+![image](https://github.com/user-attachments/assets/d507dd5c-c610-4e25-9daf-45a426628c90)
+
+
