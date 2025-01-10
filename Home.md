@@ -22,4 +22,10 @@ Nimetään virtuaalikone (1) valitaan tallennus hakemisto (2) painetaan next (3)
 
 ![image](https://github.com/user-attachments/assets/f7c02b36-3317-44aa-b9a1-410e07164547)
 
+Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2.sukupolven virtuaalikoneiksi (Generation 2).
+
+![image](https://github.com/user-attachments/assets/6a27daa8-d7d8-45b1-87c5-ff9ca4c35eef)
+
+Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dynaaminen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta  minimivaatimukset tai suositukset.
+
 
